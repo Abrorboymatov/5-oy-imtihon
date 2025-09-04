@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <body class="bg-gray-200">
+    <div class="px-4 md:px-[10%]">
+      <nav>
+        <div class="flex justify-between py-4 h-[50px] md:hidden">
+          <button class="md:hidden text-2xl" id="menu-btn">
+            <i class="fa-solid fa-bars color-[blue]"></i>
+          </button>
+          <div><img src="./img/asaxiy logo.svg" alt="" /></div>
+          <div
+            class="flex justify-between gap-2 items-center justify-between md:hidden"
+          >
+            <div><img src="./img/bayroq.png" alt="" /></div>
+            <select name="language">
+              <option value="uz">Uz</option>
+              <option value="ru">Rus</option>
+            </select>
+            <div><img src="./img/tarozi.png" alt="" /></div>
+          </div>
+        </div>
+      </nav>
+      <div class="pt-6 md:hidden">
+        <form action="text">
+          <input
+            class="border w-full p-1 rounded-lg"
+            type="text"
+            placeholder="Поиск..."
+          />
+        </form>
+      </div>
+    </div>
+
+    <nav
+      class="hidden md:bg-white md:px-6 py-4 md:flex justify-between items-center border-b md:gap-2"
+    >
+    
+    <a href="#">  <div><img src="./img/asaxiy logo.svg" alt="" /></div></a>
+      <button class="bg-[#006BFF] rounded-lg px-5 py-3 flex items-center gap-2">
+        <i class="fa-solid fa-bars color-[blue]"></i>Категории
+      </button>
+      <form class="flex rounded-lg  w-full" action="text">
+        <input class="border w-full p-1" type="text" placeholder="Поиск..." />
+        <button class="bg-[#006BFF] text-[#FFFFFF] text-[16px] px-5 py-3">
+          Искать
+        </button>
+      </form>
+
+      <div class="flex justify-between gap-4">
+        <div class="flex flex-col items-center gap-1">
+          <div><img src="./img/tarozi.png" alt=""/></div>
+          <a href="#">Сравнение</a>
+        </div>
+        <div class="flex flex-col items-center gap-1">
+           <div> <img src="./img/Оплатить.svg" alt=""></div>
+            <a href="#">Оплатить</a>
+        </div>
+        <div class="flex flex-col items-center gap-1">
+            <div><img src="./img/Отследить заказ.svg" alt=""></div>
+            <a href="">Отследить</a>
+        </div>
+        <div class="flex flex-col items-center gap-1">
+        <div><img src="./img/cart.svg.svg" alt=""></div>
+        <a href="./index3.html">Корзина</a>
+        </div>
+
+        <div class="flex flex-col items-center gap-1">
+           <div> <img src="./img/Избранное.svg" alt=""></div>
+            <a href="./index2.html">Избранное</a>
+        </div>
+<div class="flex items-center flex-col">
+    <div><img src="./img/bayroq.png" alt="" /></div>
+        <select class="" name="language">
+              <option value="uz">Uz</option>
+              <option value="ru">Rus</option>
+        </select>
+        
+      </div>
+    </nav>
+
+    <div class="hidden md:flex justify-between p-6 shadow-md">
+        <a class="text-[#282830] text-[15px] hover:text-[green] hover:underline" href="">Супер цена</a>
+        <a class="text-[#282830] text-[15px] hover:text-[green] hover:underline" href="">0-0-6</a>
+        <a class="text-[#282830] text-[15px] hover:text-[green] hover:underline" href="">Лучшее для студентов</a>
+        <a class="text-[#282830] text-[15px] hover:text-[green] hover:underline" href="">Смартфоны</a>
+        <a class="text-[#282830] text-[15px] hover:text-[green] hover:underline" href="">Бытовая техника</a>
+        <a class="text-[#282830] text-[15px] hover:text-[green] hover:underline" href="">Книги</a>
+        <a class="text-[#282830] text-[15px] hover:text-[green] hover:underline" href="">Телевизоры</a>
+        <a class="text-[#282830] text-[15px] hover:text-[green] hover:underline" href="">Ноутбуки</a>
+
+    </div>
+
+    
+    <div
+      class="hidden md:hidden bg-white shadow-md px-6 py-4 absolute top-0 left-0 w-[90%] h-screen z-50"
+      id="mobile-menu"
+    >
+    
+      <div class="flex justify-between">
+        <div><img src="./img/asaxiy logo.svg" alt="" /></div>
+        <button class="text-3xl" id="close-btn">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+  
+      <ul class="space-y-4 mt-10 text-lg">
+        <li class="flex gap-2 items-center">
+          <div><img src="./img/Оплатить.svg" alt="" /></div>
+          <a href="#" class="block hover:text-blue-500">Оплатить</a>
+        </li>
+        <li class="flex gap-2 items-center">
+          <img src="./img/tracker.svg.svg" alt="" /><a
+            href="#"
+            class="block hover:text-blue-500"
+            >Отследить</a
+          >
+        </li>
+        <li class="flex gap-2 items-center">
+          <img src="./img/Оплатить.svg" alt="" /><a
+            href="#"
+            class="block hover:text-blue-500"
+            >Services</a
+          >
+        </li>
+        <li class="flex gap-2 items-center">
+          <img src="./img/tracker.svg.svg" alt="" /><a
+            href="#"
+            class="block hover:text-blue-500"
+            >Телевизоры</a
+          >
+        </li>
+        <li class="flex gap-2 items-center">
+          <img src="./img/Оплатить.svg" alt="" /><a
+            href="#"
+            class="block hover:text-blue-500"
+            >Ноутбуки</a
+          >
+        </li>
+      </ul>
+
+      <div class="flex flex-col gap-4">
+        <h3 class="text-[#0D0D0D] text-[20px] pt-[30px]">
+          Доставка и магазины
+        </h3>
+        <button
+          class="bg-[#F1F5F9] rounded-lg flex justify-between text-[#0F172A] text-[24px] p-4"
+        >
+          <img src="./img/store.svg.svg" alt="" />Наши магазины
+          <a href="#">></a>
+        </button>
+        <button
+          class="bg-[#F1F5F9] rounded-lg flex justify-between text-[#0F172A] text-[24px] p-4"
+        >
+          <img src="./img/delivery-point.svg fill.svg" alt="" />Пункты выдачи
+          <a href="#">></a>
+        </button>
+        <button
+          class="bg-[#F1F5F9] rounded-lg flex justify-between text-[#0F172A] text-[24px] p-4"
+        >
+          <img src="./img/store.svg.svg" alt="" />Доставка <a href="#">></a>
+        </button>
+
+        <div class="flex items-center justify-center gap-2 pt-5 ">
+          <img src="./img/Symbol.svg" alt="" />
+          <img src="./img/Item → Link.svg" alt="" />
+          <img src="./img/Symbol.svg" alt="" />
+        </div>
+      </div>
+    </div>
+
+
+
+
+
+    <section
+      id="products"
+      class="w-[90%] mb-10 m-auto mt-8 grid grid-cols-2 md:grid-cols-5 gap-5"
+    >
+      <div
+        class="w-full relative bg-white p-3 rounded-xl shadow-md h-[350px] md:h-[420px] flex flex-col justify-between"
+        data-id="1"
+        data-title="Смартфон HONOR X6c 6/128GB Полночный чёрный"
+        data-price="1619000"
+        data-img="https://cdn.asaxiy.uz/asaxiy-content/product/main_image/desktop/6851101f50aea.webp"
+      >
+        <div>
+          <img
+            src="https://cdn.asaxiy.uz/asaxiy-content/product/main_image/desktop/6851101f50aea.webp"
+            alt=""
+            class="w-[200px] mx-auto"
+          />
+        </div>
+        <div class="absolute top-1 right-1">
+          <i class="fa-regular fa-heart cursor-pointer like-btn"></i>
+        </div>
+        <div>
+          <h4 class="text-[#141821] font-semibold text-[14px] max-w-[215px]">
+            Смартфон HONOR X6c 6/128GB Полночный чёрный
+          </h4>
+          <div class="flex justify-between mt-3">
+            <div><img src="./img/yulduz.svg" alt="5stars" /></div>
+            <p class="text-[#C2C6D1] text-[12px]">1 отзывов</p>
+          </div>
+          <h3 class="text-[#006BFF] text-[18px] font-bold my-4">
+            1 619 000 сум
+          </h3>
+        </div>
+        <div class="flex justify-between items-center mt-auto">
+          <button
+            class="bg-[#006BFF] text-white text-[13px] font-bold w-[172px] h-[40px] rounded-lg"
+          >
+            Купить в один клик
+          </button>
+          <button
+            class="bg-[#00BFAF] mb-4 rounded-lg flex items-center justify-center w-[50px] h-[40px]"
+          >
+            <img src="./img/Button.png" alt="" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-4 my-[30px] gap-2 grid grid-cols-1 md:grid-cols-2">
+<div class="flex bg-[#006BFF] mb-[30px] p-4 rounded-lg">
+  <div class="flex flex-col gap-4 items-center">
+    <div><img src="./img/asaxiy logo.svg" alt=""></div>
+    <p class="text-[#FFFFFF] text-4">Сканируйте QR-код и скачивайте
+приложение и совершайте покупки
+быстро и удобно</p>
+<div><img src="./img/market.svg fill.png" alt=""></div>
+<div class="flex items-center gap-3">
+    <div><img src="./img/Link.png" alt=""></div>
+    <div><img src="./img/ras.png" alt=""></div>
+    <div><img src="./img/asaxiy market app.png" alt=""></div>
+</div>
+  </div>
+  <div><img src="./img/iphone.png" alt=""></div>
+</div>
+
+<div class="flex bg-[#FF5858] mb-[30px] p-4 rounded-lg">
+  <div class="flex gap-4 flex-col items-center">
+    <div><img src="./img/asaxiy logo.svg" alt=""></div>
+    <p class="text-[#FFFFFF] text-4">Сканируйте QR-код и скачивайте
+приложение и совершайте покупки
+быстро и удобно</p>
+<div><img src="./img/market.svg fill.png" alt=""></div>
+<div class="flex items-center gap-3">
+    <div><img src="./img/Link.png" alt=""></div>
+    <div><img src="./img/ras.png" alt=""></div>
+    <div><img src="./img/asaxiy market app.png" alt=""></div>
+</div>
+  </div>
+  <div><img src="./img/iphone.png" alt=""></div>
+</div>
+
+
+    </section>
+
+    <section class="p-4">
+<div class="flex justify-between p-4">
+  <h3 class="text-4 text-[#262626]">Известные бренды</h3>
+  <a class="text-[#007BFF] text-[4]" href="">Все бренды</a>
+</div>
+
+<div class="flex gap-3 overscroll-auto">
+  <div><img src="./img/18.png" alt=""></div>
+  <div><img src="./img/log.png" alt=""></div>
+  <div><img src="./img/yarim.png" alt=""></div>
+  <div><img src="./img/18.png" alt=""></div>
+  <div><img src="./img/log.png" alt=""></div>
+  <div><img src="./img/yarim.png" alt=""></div>
+  <div><img src="./img/18.png" alt=""></div>
+  <div><img src="./img/log.png" alt=""></div>
+  <div><img src="./img/yarim.png" alt=""></div>
+</div>
+
+    </section>
+
+
+    <section class="p-4">
+      <div>
+        <h4 class="text-[#212529] text-[40px] flex items-center justify-center">О компании Asaxiy</h4>
+        <p class="text-[#212529] text-4">Главное преимущество нашей компании, которая занимается поставками бытовой техники и электроники в Узбекистане – многолетний опыт работы и заслуженное доброе
+имя. С момента своего развития интернет-магазин Asaxiy и его команда неустанно следит за тенденциями спроса потребительского рынка, что дает нам возможность всегда
+быть в курсе самых последних технологий и инновационных решений. Специалисты компании внимательно изучают желания наших клиентов, поэтому ресурс постоянно
+обновляется качественными новинками, имеющими доступную стоимость.</p>
+      </div><hr>
+      <div><h3 class="text-[#212529] text-[16px]">Принцип работы компании</h3></div>
+      <h3 class="text-[#212529] text-4">Наши преимущества</h3>
+    </section>
+
+
+
+    <section class="bg-[#006BFF] p-6 py-[40px]">
+        <div class="bg-[#FFFFFF] gap-2 rounded-lg p-6 grid grid-cols-1 md:grid-cols-4">
+<div class="flex items-center gap-2">
+    <div><img src="./img/market.svg" alt=""></div>
+    <div class="flex flex-col gap-1">
+      <h4 class="text-[#282830] text-4">Больше не нужно ходить на базар</h4>
+      <p class="text-[#858997] text-[14px]">У нас выгодные цены и
+доставка до дома</p>
+    </div>
+</div>
+
+<div class="flex items-center gap-2">
+    <div><img src="./img/delivery.svg" alt=""></div>
+    <div class="flex flex-col gap-1">
+      <h4 class="text-[#282830] text-4">Быстрая доставка</h4>
+      <p class="text-[#858997] text-[14px]">Наш сервис удивит вас</p>
+    </div>
+</div>
+
+<div class="flex items-center gap-2">
+    <div><img src="./img/return.svg.svg" alt=""></div>
+    <div class="flex flex-col gap-1">
+      <h4 class="text-[#282830] text-4">Удобства для вас</h4>
+      <p class="text-[#858997] text-[14px]">Быстрое оформление и <br>
+гарантия на возврат в <br>
+случае неисправности</p>
+    </div>
+</div>
+
+<div class="flex items-center gap-2">
+    <div><img src="./img/card.svg fill.svg" alt=""></div>
+    <div class="flex flex-col gap-1">
+      <h4 class="text-[#282830] text-4">Рассрочка</h4>
+      <p class="text-[#858997] text-[14px]">Без предоплаты на 3, 6 или <br>
+12 месяцев</p>
+    </div>
+</div>
+
+        </div>
+
+    </section>
+
+    <footer class="p-6 py-[30px]">
+<div class="grid grid-cols-1 gap-1 md:grid-cols-5">
+  <div class="flex flex-col gap-1">
+    <h3 class="text-[#0D0D0D] text-[20px]">Об Asaxiy</h3>
+    <a href="">О нас</a>
+    <a href="">Карьера в Asaxiy</a>
+    <a href="">Лицензии и сертификаты</a>
+    <a href="">Политика Asaxiy</a>
+    <a href="">Контакты</a>
+  </div>
+
+   <div class="flex flex-col gap-1">
+    <h3 class="text-[#0D0D0D] text-[20px]">Покупателям</h3>
+    <a href="">Часто задаваемые вопросы</a>
+    <a href="">Статус «El-yurt ishonchi»</a>
+    <a href="">«Asaxiy Plus»</a>
+    <a href="">Договор публичной оферты «Asaxiy Plus»</a>
+    <a href="">Оферта для рассрочки</a>
+    <a href="">Публичная оферта</a>
+    <a href="">Публичная оферта для онлайн-курсов</a>
+  </div>
+
+   <div class="flex flex-col gap-1">
+    <h3 class="text-[#0D0D0D] text-[20px]">Информации</h3>
+    <a href="">Наши бренды</a>
+    <a href="">Новости</a>
+    <a href="">Блог</a>
+    <a href="">Карта сайта</a>
+  </div>
+
+  <div class="flex flex-col gap-1">
+    <h3 class="text-[#0D0D0D] text-[20px]">Для связи</h3>
+    <div class="flex gap-2">
+      <div><img src="./img/SVG.svg" alt=""></div>
+      <p> +998 71 200 01 05</p>
+    </div>
+
+    <div class="flex gap-2">
+      <div><img src="./img/telegram.svg fill.svg" alt=""></div>
+      <a href="">info@asaxiy.uz</a>
+    </div>
+
+    <div class="flex gap-2">
+      <div><img src="./img/telegram.svg fill.svg" alt=""></div>
+      <a href="">Telegram bot</a>
+    </div>
+
+    <div class="flex gap-2">
+      <div><img src="./img/Link.svg" alt=""></div>
+      <a href="">улица Гавхар 124, Ташкент</a>
+    </div>
+  </div>
+
+  <div class="flex flex-col gap-2">
+    <h3 class="text-[#0D0D0D] text-[20px]">Доставка и магазины</h3>
+     <button
+          class="bg-[#F1F5F9] rounded-lg flex justify-between text-[#0F172A] text-[24px] p-4"
+        >
+          <img src="./img/store.svg.svg" alt="" />Наши магазины
+          <a href="#">></a>
+        </button>
+        <button
+          class="bg-[#F1F5F9] rounded-lg flex justify-between text-[#0F172A] text-[24px] p-4"
+        >
+          <img src="./img/delivery-point.svg fill.svg" alt="" />Пункты выдачи
+          <a href="#">></a>
+        </button>
+        <button
+          class="bg-[#F1F5F9] rounded-lg flex justify-between text-[#0F172A] text-[24px] p-4"
+        >
+          <img src="./img/store.svg.svg" alt="" />Доставка <a href="#">></a>
+        </button>
+  </div>
+
+</div>
+
+<div class="pt-8 pb-4 ">
+<div class="flex justify-between pt-[30px]">
+  <h3 class="text-[#0D0D0D] text-[20px]">Виды оплаты</h3>
+  <h4 class="text-[#0D0D0D] text-[20px]">Мы в соц. сетях</h4>
+</div>
+<div class="flex gap-3 pt-[30px]" >
+  <div><img src="./img/Background.png" alt=""></div>
+  <div><img src="./img/bk.png" alt=""></div>
+  <div><img src="./img/Humo.png" alt=""></div>
+  <div><img src="./img/Uzkard.png" alt=""></div>
+  <div><img src="./img/Background.png" alt=""></div>
+  <div><img src="./img/bk.png" alt=""></div>
+  <div class="flex gap-2 items-center">
+<div><img src="/img/telegram.svg fill.svg" alt=""></div>
+<div><img src="./img/facebook.svg" alt=""></div>
+<div><img src="./img/Wi-fi.svg" alt=""></div>
+<div><img src="./img/yutub.svg" alt=""></div>
+  </div>
+</div>
+</div>
+<hr>
+
+  
+        <p class="text-[#64748B] text-4 pt-4">
+          2015 - 2025 Интернет-магазин asaxiy.uz: Бытовая техника и др. Доставка
+          товаров осуществляется во все регионы. Все права защищены.
+        </p>
+
+
+    
+    </footer>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
